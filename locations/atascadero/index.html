@@ -89,9 +89,9 @@ h2.section-title{font-family:var(--font-serif);font-size:clamp(26px,3vw,40px);fo
 @media(max-width:700px){.case-grid{grid-template-columns:1fr;}}
 
 
-.content-img-block{margin:28px 0;border-radius:8px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.09);max-height:300px;}
-.content-img-block img{width:100%;height:100%;max-height:300px;object-fit:cover;object-position:center;display:block;}
-.content-img-block img{width:100%;height:auto;display:block;}
+.content-img-block{margin:28px 0;border-radius:8px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.09);aspect-ratio:16/9;max-height:300px;}
+.content-img-block img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;}
+
 @media(max-width:600px){.content-img-block.img-half{grid-template-columns:1fr;}}
 
 
@@ -110,7 +110,7 @@ h2.section-title{font-family:var(--font-serif);font-size:clamp(26px,3vw,40px);fo
 .hero-checks{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:28px;padding:0;}
 .hero-checks li{display:flex;align-items:center;gap:10px;font-size:14.5px;color:rgba(255,255,255,0.88);}
 .hero-checks li::before{content:'';width:20px;height:20px;min-width:20px;flex-shrink:0;border-radius:50%;background:rgba(201,168,76,0.15);border:1.5px solid var(--gold);background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5 10l3.5 3.5L15 7' stroke='%23C9A84C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:contain;}
-.hero-badges{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:4px;}
+.hero-badges{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:4px;margin-bottom:22px;}
 .badge-item{display:flex;align-items:center;gap:7px;font-size:12px;color:rgba(255,255,255,0.6);font-weight:600;letter-spacing:0.03em;}
 .badge-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0;}
 
@@ -218,7 +218,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p style="color:var(--text-mid);line-height:1.8;margin-bottom:18px;font-size:16px;">Atascadero home values have risen with the broader SLO County market. Properties in established neighborhoods off Del Rio Road, on the east side near the lake, and throughout the city regularly transact above $650,000. For any Atascadero homeowner at that value, California probate exposure under current law is significant. Our flat-fee trust packages and free case evaluations are available by phone or video, with in-person appointments at our SLO office typically available within one to two weeks.</p>
 <div class="trust-doc-float">
   <img src="/images/document-trust-estate-plan.png" alt="California living trust document example John Doe Living Trust estate plan pour-over will" loading="lazy">
-</div>
+</div><div style="clear:both"></div>
 
     <p style="color:var(--text-mid);line-height:1.8;margin-bottom:18px;font-size:16px;">Most everyone needs a trust. Our estate planning attorneys are also litigators who bring courtroom experience to every document they create. See our <a href="/services/trusts-estates/" style="color:var(--gold);font-weight:700;">trusts and estate planning page</a> and our <a href="/services/estate-planning/" style="color:var(--gold);font-weight:700;">living trusts and wills page</a> for the complete picture. When a loved one has already passed without a trust, our <a href="/services/probate/" style="color:var(--gold);font-weight:700;">probate team</a> handles the administration.</p>
 
@@ -312,11 +312,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </div>
 </section>
-
-<div class="content-img-block">
-  <img src="/images/residential-neighborhood-slo-county-800px.jpg" alt="Residential neighborhood Atascadero California 93422 estate planning service area" loading="lazy">
-</div>
-
+<div class="wrap" style="max-width:820px;"><div class="content-img-block"><img src="/images/residential-neighborhood-slo-county-800px.jpg" alt="Residential neighborhood Atascadero California 93422 estate planning service area" loading="lazy"></div></div>
 <section class="cta-strip">
   <div class="wrap">
     <h2>Quality Legal Counsel for Atascadero and North Central SLO County</h2>

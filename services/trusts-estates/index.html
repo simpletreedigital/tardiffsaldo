@@ -91,9 +91,9 @@ h2.section-title{font-family:var(--font-serif);font-size:clamp(26px,3vw,40px);fo
 @media(max-width:700px){.case-grid{grid-template-columns:1fr;}}
 
 
-.content-img-block{margin:28px 0;border-radius:8px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.09);max-height:300px;}
-.content-img-block img{width:100%;height:100%;max-height:300px;object-fit:cover;object-position:center;display:block;}
-.content-img-block img{width:100%;height:auto;display:block;}
+.content-img-block{margin:28px 0;border-radius:8px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.09);aspect-ratio:16/9;max-height:300px;}
+.content-img-block img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;}
+
 @media(max-width:600px){.content-img-block.img-half{grid-template-columns:1fr;}}
 
 
@@ -118,7 +118,7 @@ h2.section-title{font-family:var(--font-serif);font-size:clamp(26px,3vw,40px);fo
 .hero-checks{list-style:none;display:flex;flex-direction:column;gap:9px;margin-bottom:28px;padding:0;}
 .hero-checks li{display:flex;align-items:center;gap:10px;font-size:14.5px;color:rgba(255,255,255,0.88);}
 .hero-checks li::before{content:'';width:20px;height:20px;min-width:20px;flex-shrink:0;border-radius:50%;background:rgba(201,168,76,0.15);border:1.5px solid var(--gold);background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M5 10l3.5 3.5L15 7' stroke='%23C9A84C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-size:contain;}
-.hero-badges{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:4px;}
+.hero-badges{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:4px;margin-bottom:22px;}
 .badge-item{display:flex;align-items:center;gap:7px;font-size:12px;color:rgba(255,255,255,0.6);font-weight:600;letter-spacing:0.03em;}
 .badge-dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0;}
 
@@ -227,7 +227,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         <p>Tardiff &amp; Saldo is a San Luis Obispo estate planning law firm at 1235 Palm St. As trust and estate attorneys for SLO County families, we prepare living trusts, pour-over wills, powers of attorney and healthcare directives, and we help you move your property into the trust. Our attorneys are also litigators who have seen trust disputes in court. Estate plans are flat-fee and your first case evaluation is free at (888) 461-2215. We also serve clients as an <a href="/locations/santa-maria/estate-planning/">estate planning attorney in Santa Maria</a> and an <a href="/services/elder-law/san-luis-obispo/">elder law attorney in San Luis Obispo</a>.</p>
 
-        <div class="section-label">Trust and Estate Planning in California</div>
+        
+<div class="content-img-block"><img src="/images/family-of-5-1000px-tardiff.jpg" alt="California family protected by a properly structured estate plan" loading="lazy"></div>
+<div class="section-label">Trust and Estate Planning in California</div>
         <h2 class="section-title" style="margin-top:0;">Why a Living Trust Matters More Here Than Almost Anywhere Else</h2>
 
         <p>San Luis Obispo County home values have climbed steadily for more than a decade. A modest house near downtown SLO now easily clears $900,000. Coastal properties in Morro Bay, Pismo Beach, and Avila Beach routinely exceed $1.2 million. That matters for estate planning because California probate is calculated on the <strong>gross value of your estate</strong>, not your equity. A home with a $600,000 mortgage and a $1 million market value is a $1 million probate estate.</p>
@@ -235,7 +237,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p>While we are rooted in the Central Coast, we serve estate planning clients throughout California. Trust law, probate avoidance, Prop 19 planning, and the statutory fee structure under the California Probate Code apply statewide. Clients in the Bay Area, Los Angeles, Sacramento, San Diego, and across California retain us for living trust packages, Prop 19 analysis, and probate matters. Most of our out-of-area work is completed entirely by phone, video, and secure document delivery. If you are a California resident with real property in the state, we can help you regardless of where you are located.</p>
 <div class="trust-doc-float">
   <img src="/images/document-trust-estate-plan.png" alt="Sample living trust document" loading="lazy">
-</div>
+</div><div style="clear:both"></div>
 
 
 
@@ -327,6 +329,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 <div class="wrap"><p style="color:var(--text-mid);font-size:14px;padding:18px 0;">Our <a href="/" style="color:var(--gold);font-weight:700;">trust and estate planning attorney in San Luis Obispo</a> page covers the full range of services we offer.</p></div>
+
+<div class="wrap" style="max-width:820px;"><div class="content-img-block"><img src="/images/Lawyer-with-suit-and-tie.jpg" alt="Trusts and estates attorney at Tardiff & Saldo Law Offices" loading="lazy"></div></div>
 <section class="faq-section">
   <div class="wrap">
     <div class="section-label">Common Questions</div>
