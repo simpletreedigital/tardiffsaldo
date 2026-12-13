@@ -74,6 +74,11 @@ h2.section-title{font-family:var(--font-serif);font-size:clamp(26px,3vw,40px);fo
 .fb-card{max-width:760px;margin:0 auto;background:var(--white);border:1px solid #E8E2D0;border-radius:10px;padding:12px;overflow:hidden;}
 .fb-card iframe{min-height:600px;border-radius:6px;}
 .fb-note{text-align:center;font-size:13px;color:var(--text-light);margin-top:16px;}
+.trust-bar{background:var(--white);border-bottom:1px solid #E8E4D8;border-top:1px solid #E8E4D8;padding:20px 1.5rem;}
+.trust-bar-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;}
+.trust-item{display:flex;align-items:center;gap:10px;opacity:0.72;}
+.trust-item img{height:36px;width:auto;}
+@media(max-width:700px){.trust-bar-inner{gap:20px;}}
 </style>
 </head>
 <body>
@@ -90,6 +95,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p style="font-size:16px;color:rgba(255,255,255,0.78);line-height:1.65;">You trusted us with something important. Now we'd like to hear how it went. Your honest feedback helps us serve you, and the next family, even better.</p>
   </div>
 </section>
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="trust-item"><img src="/images/800px-CalBarSeal.svg.png" alt="California State Bar" height="36"><span>CA State Bar</span></div>
+    <div class="trust-item"><img src="/images/CLA_LOGO_Copper.cropped.png" alt="California Lawyers Association" height="36"><span>CLA Member</span></div>
+    <div class="trust-item"><img src="/images/SLO-Chamber-Logo.jpeg" alt="SLO Chamber of Commerce" height="36"><span>SLO Chamber</span></div>
+    <div class="trust-item"><img src="/images/BBB-Logo.png" alt="Better Business Bureau" height="36"><span>BBB Accredited</span></div>
+    <div class="trust-item"><img src="/images/avvo.png" alt="Avvo Rated" height="36"><span>Avvo Rated</span></div>
+  </div>
+</div>
+
 
 <section class="fb-section">
   <div class="fb-card">
