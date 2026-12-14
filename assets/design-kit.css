@@ -25,3 +25,5 @@
   .split--flip > :first-child{order:0;}
   .figure--wide img{aspect-ratio:16/9;}
 }
+
+.section--cta{background:var(--gold-pale);border-top:3px solid var(--gold);text-align:center;padding:64px 1.5rem;}
