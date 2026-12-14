@@ -1,0 +1,27 @@
+/* Design kit: shared layout system. Pages use these classes, never inline section backgrounds.
+   Rhythm: alternate .section--light and .section--tint down the page; .section--dark for CTA bands. */
+.section--light,.section--tint,.section--dark{padding:72px 1.5rem;}
+.section--light{background:var(--white);}
+.section--tint{background:var(--off-white);border-top:1px solid #E8E2D0;border-bottom:1px solid #E8E2D0;}
+.section--dark{background:var(--navy);color:var(--white);}
+.wrap--md{max-width:1040px;}
+
+/* Figures: every image sits in one of these. Rounded, one shadow, fixed aspect ratio. */
+.figure{margin:0;border-radius:10px;overflow:hidden;box-shadow:0 6px 24px rgba(15,31,61,0.12);}
+.figure img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;}
+.figure--wide img{aspect-ratio:21/9;}
+.figure figcaption{font-size:13px;color:var(--text-light);padding:10px 14px;background:var(--white);}
+/* Portrait/document images: framed card on a tinted panel, centered, never floated. */
+.figure-doc{margin:0;background:var(--gold-pale);border-radius:10px;padding:32px;display:flex;justify-content:center;}
+.figure-doc img{display:block;width:100%;max-width:320px;height:auto;border-radius:4px;box-shadow:0 8px 28px rgba(15,31,61,0.2);}
+
+/* Split: text one side, figure the other. .split--flip puts the figure on the left. */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;margin:48px 0;}
+.split--flip > :first-child{order:2;}
+.split p:last-child{margin-bottom:0;}
+@media(max-width:768px){
+  .section--light,.section--tint,.section--dark{padding:48px 1.25rem;}
+  .split{grid-template-columns:1fr;gap:24px;margin:32px 0;}
+  .split--flip > :first-child{order:0;}
+  .figure--wide img{aspect-ratio:16/9;}
+}
